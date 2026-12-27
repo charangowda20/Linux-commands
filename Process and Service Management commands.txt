@@ -1,0 +1,25 @@
+﻿Process and Service Management
+No.
+	Command
+	Purpose
+	1
+	ps aux
+	Displays running processes
+	2
+	top
+	Monitors processes in real time
+	3
+	htop
+	Interactive process monitoring
+	4
+	pgrep firefox
+	Finds process IDs by name
+	5
+	kill PID
+	Sends a termination signal to a process
+	6
+	systemctl status ssh
+	Checks SSH service status
+	7
+	systemctl list-units --type=service
+	Lists loaded services
